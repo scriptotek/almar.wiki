@@ -1,8 +1,7 @@
 
 * `vocabularies`: list of vocabularies. Options for each environment: 
   * `marc_code`: The vocabulary code in `$2` subfields
-  * `id_service`: URL to ID lookup service: The variables `{vocabulary}`, `{term}` and `{tag}` (MARC tag)
-can be used in the URL.
+  * `id_service`: URL to ID lookup service (optional). See [this page](https://github.com/scriptotek/almar/wiki/Authority-ID-lookup-service) for more info.
 * `default_vocabulary`: The `marc_code` of the default vocabulary to use if none is specified explicitly.
 * `env`: list of environments. Options for each environment: 
   * `name`: some name. Use with `default_env` to make the environment the default, or specify `-e {name}` to use the environment when running the program.
